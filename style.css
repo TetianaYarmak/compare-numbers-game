@@ -22,7 +22,7 @@ dialog:not([open]) {
 .compare {
   display: flex;
   margin: auto;
-  gap: 3em;
+  gap: 6em;
   justify-content: center;
   align-items: center;
   text-align: center;
@@ -35,8 +35,8 @@ dialog:not([open]) {
     li {
       width: 1em;
       height: 1em;
-      background: #333;
-      border-radius: 10%;
+      background: blue;
+      border-radius: 50%;
     }
   }
 
